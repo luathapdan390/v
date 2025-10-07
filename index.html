@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tái Lập Trình Tài Chính Tâm Thức (Spider-Mindset)</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="web-slinger-background"></div>
+    <div class="container">
+        <header class="spidey-header">
+            <i class="fas fa-spider header-icon"></i>
+            <h1>TÁI LẬP TRÌNH TÀI CHÍNH TÂM THỨC</h1>
+            <p>Trở thành "Người Nhện" quản lý tiền xuất sắc của chính bạn!</p>
+        </header>
+
+        <div class="score-card">
+            <h2>ĐIỂM SỨC MẠNH TÂM THỨC (POWER SCORE)</h2>
+            <div id="totalScore" class="power-score">0</div>
+            <p class="score-tip">Mỗi thay đổi tích cực sẽ tăng cường "Lưới Nhện Niềm Tin" của bạn!</p>
+        </div>
+
+        <div class="section web-variables">
+            <h3>PHÂN TÍCH VÀ BIẾN ĐỔI GỐC RỄ</h3>
+            <div class="variable-item">
+                <label for="nurturers">1. **Người Nuôi Nấng:** Người bạn ngưỡng mộ nhất trong số họ? (Nhập điểm từ 1-10)</label>
+                <input type="number" id="nurturers" value="0" min="0" max="10" oninput="calculateScore()">
+            </div>
+            <div class="variable-item">
+                <label for="admireView">2. **Trong mắt người ấy, bạn là người như thế nào?** (Nhập điểm tích cực từ 1-10)</label>
+                <input type="number" id="admireView" value="0" min="0" max="10" oninput="calculateScore()">
+            </div>
+            <div class="variable-item">
+                <label for="greatDeeds">3. **Trong mắt người đó, bạn làm được gì?** (Nhập điểm thành tựu từ 1-10)</label>
+                <input type="number" id="greatDeeds" value="0" min="0" max="10" oninput="calculateScore()">
+            </div>
+        </div>
+        
+        <div class="section positive-reprogramming">
+            <h3>TÁI THIẾT LẬP NIỀM TIN TÍCH CỰC (Affirmations)</h3>
+            <div class="affirmation-list">
+                <p><i class="fas fa-check-circle"></i> **Tôi là nhà quản lý tiền xuất sắc.**</p>
+                <p><i class="fas fa-check-circle"></i> **Tôi chỉ mua tài sản, không mua tiêu sản.**</p>
+                <p><i class="fas fa-check-circle"></i> **Tôi dùng tiền để mua thông tin, đi ăn, và mời người thành công đi du lịch.**</p>
+                <p><i class="fas fa-check-circle"></i> **Khách hàng đến với tôi như hơi thở, từ mọi ngóc ngách, phục vụ không xuể.**</p>
+                <p><i class="fas fa-check-circle"></i> **Tôi hút đến người tâm sáng, tầm nhìn lớn, có tâm, có tầm, có tài.**</p>
+                <p><i class="fas fa-check-circle"></i> **Những người đến với tôi là những người uy tín, thương hiệu, yêu bộ công thức của thầy, học tập xong ở lại Liên Minh để lan toả giá trị.**</p>
+                <p><i class="fas fa-check-circle"></i> **Hợp tác của tôi dựa trên thế mạnh của đôi bên.**</p>
+                
+                <p><i class="fas fa-check-circle"></i> **Tôi thông minh, có tri thức trí tuệ. Hành xử đúng mục.**</p>
+                <p><i class="fas fa-check-circle"></i> **Tôi bản lĩnh sắc sảo. Tự tin, mạnh mẽ.**</p>
+                <p><i class="fas fa-check-circle"></i> **Tôi làm việc nhanh và đúng. Nhanh và chính xác.**</p>
+                <p><i class="fas fa-check-circle"></i> **Tôi giàu sang, làm việc khoa học. Hoàn thành mọi việc trước hạn định. Đầy người theo đuổi.**</p>
+                <p><i class="fas fa-check-circle"></i> **Không, Nhà mình đầy tiền. Tiền bạc đầy đủ trong cuộc sống của tôi. Tôi tiêu xài những thứ cần thiết, ưu tiên đầu tư gia tăng tài sản.**</p>
+            </div>
+        </div>
+
+        <div class="section limiting-beliefs">
+            <h3>CHUYỂN HÓA NIỀM TIN HẠN CHẾ (Venom's Lies)</h3>
+            <p>Hãy viết lại các niềm tin tiêu cực thành câu khẳng định tích cực để loại bỏ "Venom" trong tâm trí bạn.</p>
+            
+            <div class="belief-pair">
+                <p class="negative"><i class="fas fa-times-circle"></i> Niềm tin cũ: **Sau này không làm được việc lớn.**</p>
+                <textarea rows="2" placeholder="Niềm tin mới: Tôi được sinh ra để làm những việc vĩ đại, mang lại giá trị to lớn cho cộng đồng!"></textarea>
+            </div>
+            <div class="belief-pair">
+                <p class="negative"><i class="fas fa-times-circle"></i> Niềm tin cũ: **Hiền quá hay bị bắt nạt.**</p>
+                <textarea rows="2" placeholder="Niềm tin mới: Sự tử tế của tôi đi đôi với trí tuệ và sự kiên định, tôi luôn được tôn trọng và bảo vệ!"></textarea>
+            </div>
+            <div class="belief-pair">
+                <p class="negative"><i class="fas fa-times-circle"></i> Niềm tin cũ: **Dễ tin người, xót con thôi không cần làm đâu, cứ để thế cũng được.**</p>
+                <textarea rows="2" placeholder="Niềm tin mới: Tôi tin tưởng một cách có chọn lọc và đưa ra những quyết định mạnh mẽ, giúp tôi và gia đình đạt được sự giàu có và tự do tài chính!"></textarea>
+            </div>
+            
+            <div class="belief-pair">
+                <p class="negative"><i class="fas fa-times-circle"></i> Niềm tin cũ: **Người giàu tham lam. Kiếm tiền trên mồ hôi nước mắt của người nghèo. Người giàu là lừa đảo, làm ăn phi pháp.**</p>
+                <textarea rows="2" placeholder="Niềm tin mới: Tôi giàu là người thành công. Tôi làm ăn đúng pháp luật. Tôi cung cấp sản phẩm dịch vụ tốt và chất lượng cho khách hàng. Tôi tạo ra nhiều công ăn việc làm cho người dân. Người giàu có tâm sáng tầm nhìn lớn, vừa giàu vừa tốt bụng!"></textarea>
+            </div>
+            <div class="belief-pair">
+                <p class="negative"><i class="fas fa-times-circle"></i> Niềm tin cũ: **Không ai giàu ba họ, không ai khó ba đời.**</p>
+                <textarea rows="2" placeholder="Niềm tin mới: Gia tộc tôi giàu có nhiều đời. Giàu có là do tư duy. Do chỉ số thông minh tài chính. Tôi có tư duy cao, gia tăng chỉ số IQ/TC mỗi ngày và có nhiều mối quan hệ chất lượng!"></textarea>
+            </div>
+            <div class="belief-pair">
+                <p class="negative"><i class="fas fa-times-circle"></i> Niềm tin cũ: **Thất bại là mẹ thành công.**</p>
+                <textarea rows="2" placeholder="Niềm tin mới: Thành công nuôi dưỡng thành công. Thành công này là nền tảng cho thành công kế tiếp!"></textarea>
+            </div>
+            <div class="belief-pair">
+                <p class="negative"><i class="fas fa-times-circle"></i> Niềm tin cũ: **Phải làm việc chăm chỉ vất vả mới có tiền.**</p>
+                <textarea rows="2" placeholder="Niềm tin mới: Làm việc thông minh và chăm chỉ để có nhiều tiền. Tôi làm việc vì yêu thích. Làm việc nhàn nhã thảnh thơi và có rất nhiều tiền!"></textarea>
+            </div>
+            <div class="belief-pair">
+                <p class="negative"><i class="fas fa-times-circle"></i> Niềm tin cũ: **Con nhà lính tính quan.**</p>
+                <textarea rows="2" placeholder="Niềm tin mới: Tôi là nhà quản lý tiền xuất sắc. Chi tiêu và đầu tư khôn ngoan!"></textarea>
+            </div>
+            <div class="belief-pair">
+                <p class="negative"><i class="fas fa-times-circle"></i> Niềm tin cũ: **Kiếm củi 3 năm đốt một giờ.**</p>
+                <textarea rows="2" placeholder="Niềm tin mới: Tôi là nhà kinh doanh và đầu tư chủ động để thắng. Tôi giữ tiền, kiếm tiền và gia tăng tiền liên tục. Tài sản của tôi tăng trưởng liên tục!"></textarea>
+            </div>
+            <div class="belief-pair">
+                <p class="negative"><i class="fas fa-times-circle"></i> Niềm tin cũ: **Máy khôn nhờ dại chợ.**</p>
+                <textarea rows="2" placeholder="Niềm tin mới: Tôi thông minh, có tri thức trí tuệ. Hành xử đúng mục!"></textarea>
+            </div>
+            <div class="belief-pair">
+                <p class="negative"><i class="fas fa-times-circle"></i> Niềm tin cũ: **Mày hiền lành nhút nhát.**</p>
+                <textarea rows="2" placeholder="Niềm tin mới: Tôi bản lĩnh sắc sảo. Tự tin, mạnh mẽ!"></textarea>
+            </div>
+            <div class="belief-pair">
+                <p class="negative"><i class="fas fa-times-circle"></i> Niềm tin cũ: **Nhanh nhẩu đoảng.**</p>
+                <textarea rows="2" placeholder="Niềm tin mới: Tôi làm việc nhanh và đúng. Nhanh và chính xác!"></textarea>
+            </div>
+            <div class="belief-pair">
+                <p class="negative"><i class="fas fa-times-circle"></i> Niềm tin cũ: **Lười, không biết làm gì cả, sau này chó nó lấy.**</p>
+                <textarea rows="2" placeholder="Niềm tin mới: Tôi giỏi giang, làm việc khoa học. Hoàn thành mọi việc trước hạn định. Đầy người theo đuổi!"></textarea>
+            </div>
+            <div class="belief-pair">
+                <p class="negative"><i class="fas fa-times-circle"></i> Niềm tin cũ: **Bố mẹ bảo nhà mình nghèo. Kiếm tiền khó lắm nên phải nhịn ăn nhịn tiêu.**</p>
+                <textarea rows="2" placeholder="Niềm tin mới: Không, Nhà mình đầy tiền. Tiền bạc đầy đủ trong cuộc sống của tôi. Tôi tiêu xài những thứ cần thiết, ưu tiên đầu tư gia tăng tài sản!"></textarea>
+            </div>
+        </div>
+
+        <footer class="spidey-footer">
+            <p>&copy; 2025 Spider-Mindset Protocol. With great power comes great responsibility (for your money!)</p>
+        </footer>
+    </div>
+
+    <script>
+        function calculateScore() {
+            // Lấy giá trị từ các ô nhập liệu (biến số)
+            const nurturers = parseFloat(document.getElementById('nurturers').value) || 0;
+            const admireView = parseFloat(document.getElementById('admireView').value) || 0;
+            const greatDeeds = parseFloat(document.getElementById('greatDeeds').value) || 0;
+
+            // CÔNG THỨC MANG TÍNH BIỂU TƯỢNG (Bạn có thể thay đổi công thức này)
+            // Công thức: (Người Nuôi Nấng * 3) - 2 + (Trong mắt người ấy bạn là người như thế nào) + (Trong mắt người đó bạn làm được gì) * 1.5
+            let total = (nurturers * 3) - 2 + (admireView * 1) + (greatDeeds * 1.5);
+            
+            // Đảm bảo điểm không âm (vì đây là điểm tích cực)
+            if (total < 0) {
+                total = 0;
+            }
+
+            // Hiển thị tổng điểm
+            document.getElementById('totalScore').textContent = total.toFixed(1); // Hiển thị 1 chữ số thập phân
+        }
+
+        // Gọi hàm tính toán khi trang vừa tải
+        window.onload = calculateScore;
+    </script>
+</body>
+</html>

@@ -1,0 +1,238 @@
+/* Màu Chủ Đạo Spiderman */
+:root {
+    --spidey-red: #E81D23; /* Đỏ mạnh */
+    --spidey-blue: #1C2D4F; /* Xanh đậm */
+    --spidey-yellow: #FFD700; /* Vàng kim (Điểm nhấn) */
+    --spidey-gray: #f4f4f9; /* Nền nhẹ */
+    --spidey-text: #333;
+}
+
+/* HIỆU ỨNG NỀN MẠNG NHỆN - WEB SLINGER BACKGROUND */
+.web-slinger-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Mạng nhện giả lập bằng gradient */
+    background: 
+        repeating-linear-gradient(
+            45deg,
+            var(--spidey-red),
+            var(--spidey-red) 5px,
+            var(--spidey-blue) 5px,
+            var(--spidey-blue) 10px
+        ),
+        repeating-linear-gradient(
+            -45deg,
+            var(--spidey-red),
+            var(--spidey-red) 5px,
+            var(--spidey-blue) 5px,
+            var(--spidey-blue) 10px
+        ),
+        var(--spidey-gray);
+    background-size: 200% 200%; /* Kích thước lớn hơn để tạo hiệu ứng mờ ảo */
+    opacity: 0.05; /* Rất mờ để không làm mất tập trung */
+    z-index: -1;
+}
+
+/* CÁC THIẾT LẬP CHUNG */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: var(--spidey-text);
+    line-height: 1.6;
+    background-color: var(--spidey-gray);
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    border-radius: 15px;
+    border: 3px solid var(--spidey-blue); /* Viền nổi bật */
+}
+
+/* HEADER SPIDERMAN */
+.spidey-header {
+    text-align: center;
+    padding: 20px 0;
+    background: var(--spidey-red);
+    color: white;
+    border-radius: 10px 10px 0 0;
+    margin: -20px -20px 20px -20px; /* Kéo rộng ra */
+    position: relative;
+    overflow: hidden;
+}
+
+.spidey-header h1 {
+    margin: 0;
+    font-size: 2.2em;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+.header-icon {
+    font-size: 3em;
+    color: var(--spidey-yellow);
+    animation: pulse 1.5s infinite alternate;
+}
+
+/* KHU VỰC TÍNH ĐIỂM SỨC MẠNH */
+.score-card {
+    text-align: center;
+    padding: 15px;
+    margin-bottom: 30px;
+    border: 2px dashed var(--spidey-red);
+    border-radius: 10px;
+    background-color: #ffe0e0;
+}
+
+.score-card h2 {
+    color: var(--spidey-red);
+    margin-top: 0;
+    font-size: 1.5em;
+    text-transform: uppercase;
+}
+
+.power-score {
+    font-size: 4em;
+    font-weight: bold;
+    color: var(--spidey-blue);
+    margin: 10px 0;
+    text-shadow: 3px 3px var(--spidey-yellow);
+    transition: transform 0.3s ease-in-out;
+}
+
+.power-score:hover {
+    transform: scale(1.05);
+}
+
+.score-tip {
+    font-style: italic;
+    color: var(--spidey-text);
+}
+
+
+/* CÁC PHẦN NỘI DUNG CHUNG */
+.section {
+    margin-bottom: 30px;
+    padding: 20px;
+    border-left: 5px solid var(--spidey-red);
+    background-color: #fcfcfc;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.section h3 {
+    color: var(--spidey-blue);
+    border-bottom: 2px solid var(--spidey-yellow);
+    padding-bottom: 5px;
+    margin-top: 0;
+    text-transform: uppercase;
+    font-size: 1.3em;
+}
+
+/* KHU VỰC BIẾN SỐ */
+.variable-item {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.variable-item label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: var(--spidey-text);
+}
+
+.variable-item input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid var(--spidey-blue);
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 1.1em;
+    text-align: center;
+    color: var(--spidey-red);
+    font-weight: bold;
+    transition: border-color 0.3s;
+}
+
+.variable-item input[type="number"]:focus {
+    border-color: var(--spidey-red);
+    outline: none;
+}
+
+/* KHU VỰC TÁI LẬP TRÌNH (AFFIRMATIONS) */
+.affirmation-list p {
+    background-color: #e6ffe6;
+    border-left: 4px solid #4CAF50;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+.affirmation-list .fa-check-circle {
+    color: #4CAF50;
+    margin-right: 8px;
+}
+
+/* KHU VỰC CHUYỂN HOÁ NIỀM TIN HẠN CHẾ */
+.belief-pair {
+    border: 1px solid #f0b0b0;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    background-color: #fff0f0;
+}
+
+.belief-pair .negative {
+    color: #CC0000;
+    font-weight: bold;
+}
+
+.belief-pair .fa-times-circle {
+    color: #CC0000;
+    margin-right: 8px;
+}
+
+.belief-pair textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: 2px solid var(--spidey-red);
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 1em;
+    resize: vertical;
+    background-color: #fffafa;
+}
+
+/* FOOTER */
+.spidey-footer {
+    text-align: center;
+    padding-top: 20px;
+    margin-top: 20px;
+    border-top: 1px solid #ddd;
+    font-size: 0.9em;
+    color: var(--spidey-blue);
+    font-style: italic;
+}
+
+/* KEYFRAMES CHO HIỆU ỨNG NHẤP NHÁY */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    100% {
+        transform: scale(1.1);
+    }
+}
